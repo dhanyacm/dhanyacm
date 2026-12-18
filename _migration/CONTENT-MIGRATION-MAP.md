@@ -110,4 +110,4 @@ Result: 7 categories would need 7 tiles. The brief says to keep the current coun
 - `aboutme.html`: outdated Ericsson sentence replaced, typos fixed. The personal passages and the song lines were not touched.
 - `_includes/header.html`: per-page description, canonical and Open Graph tags, noindex support, menu now lists every section, logo link fixed.
 - Winning Earth no longer shows a broken image (it moved into the projects table).
-- `css/`, `js/` and `images/` are unchanged.
+- `css/` and `js/` are unchanged. `images/creations/` holds web-safe copies of your four 2018 paintings (the originals stay in `images/paintings/`).

@@ -24,3 +24,33 @@
   alt: A bottle with a pale chalk-paint finish and a pink flower blended in from decoupage tissue.
   description: A beer bottle given a chalk-paint base, a decoupage flower and a coat of varnish.
   link: /crafts/2019/10/14/beer_bottle_upcycled.html
+
+# Paintings (scans from 2018). Titles are descriptive placeholders: rename them and add a line
+# about each one whenever you like.
+- title: Woman with a Fruit Platter
+  category: painting
+  show: true
+  image: /images/creations/painting-woman-with-fruit.jpg
+  alt: A painting of a woman in a red and yellow sari with green borders, holding a platter of fruit in front of a leafy tree.
+  description: A portrait of a woman in a red and yellow sari holding a platter of fruit.
+
+- title: Woman with a Basket
+  category: painting
+  show: true
+  image: /images/creations/painting-woman-with-basket.jpg
+  alt: A painting of a woman in a red headscarf and olive-green clothes, carrying a woven basket on her back, with mountains and pine trees behind her.
+  description: A woman in a red headscarf carrying a woven basket, with mountains behind her.
+
+- title: Little Girl with a Blue Bow
+  category: painting
+  show: true
+  image: /images/creations/painting-little-girl.jpg
+  alt: A coloured-pencil style portrait of a young girl with dark hair, a blue bow and a purple top.
+  description: A portrait of a little girl with a blue bow in her hair.
+
+- title: Profile in Blue
+  category: painting
+  show: true
+  image: /images/creations/painting-blue-profile.jpg
+  alt: A side-profile sketch of a woman with her hair in an updo with feathers, set against a wash of bright blue.
+  description: A side-profile study of a woman against a wash of blue.

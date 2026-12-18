@@ -1,0 +1,45 @@
+---
+layout: default
+description: "What Dhanya CM is working on, learning, creating and exploring right now."
+title: Now
+id: now
+frontpage: false
+---
+
+	<section id="banner" class="style2">
+		<div class="inner">
+			<span class="image">
+				<img src="images/pic05.jpg" alt="Banner image for the Now page" />
+			</span>
+			<header class="major">
+				<h1>Now</h1>
+			</header>
+			<div class="content">
+				<p>What I am up to these days. Last updated {{ site.data.now.updated | date: "%-d %B %Y" }}.</p>
+			</div>
+		</div>
+	</section>
+
+<!-- Main -->
+<div id="main" class="alt">
+
+	{% assign sections = "working_on|Working on,learning|Learning,creating|Creating,exploring|Exploring" | split: "," %}
+	{% for s in sections %}
+		{% assign parts = s | split: "|" %}
+		{% assign items = site.data.now[parts[0]] %}
+		{% if items and items.size > 0 %}
+	<section id="{{ parts[0] }}">
+		<div class="inner">
+			<header class="major">
+				<h2>{{ parts[1] }}</h2>
+			</header>
+			<ul>
+				{% for i in items %}<li>{{ i }}</li>
+				{% endfor %}
+			</ul>
+		</div>
+	</section>
+		{% endif %}
+	{% endfor %}
+
+</div>

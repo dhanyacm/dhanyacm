@@ -1,7 +1,7 @@
 ---
 layout: default
-description: Dhanya Personal Site Web Portfolio Page
-title: Web Portfolio
+description: "Things Dhanya CM is building: Peacock Frames, The Secret Trails, Winning Earth and more, plus websites built for family, friends and clients."
+title: Things I'm Building
 id: webportfolio
 frontpage: false
 ---
@@ -11,20 +11,18 @@ frontpage: false
 					<section id="banner" class="style2">
 						<div class="inner">
 							<span class="image">
-								<img src="images/pic06.jpg" alt="" />
+								<img src="images/pic06.jpg" alt="Banner image for the Things I'm Building page" />
 							</span>
 							<header class="major">
-								<h1>Web Development Portfolio</h1>
+								<h1>Things I'm Building</h1>
 							</header>
 							<div class="content">
-								<p>This is a self taught skill which I enjoy doing.
-								I am developing sites using HTML5, CSS, javascript and bootstrap. Most of the sites are static sites hosted in Github. 
-								The blogs are hosted in blogspot or wordpress. For some sites formspree is used for forms.
+								<p>Self taught, and a hobby I enjoy. I build with HTML5, CSS, JavaScript and Bootstrap. Most of my sites are static sites hosted on GitHub, and the blogs run on Blogspot or WordPress.
 								</p>
 							</div>
 						</div>
 					</section>
-				
+
 
 				<!-- Main -->
 					<div id="main">
@@ -33,234 +31,83 @@ frontpage: false
 							<section id="one">
 								<div class="inner">
 									<header class="major">
-										<h2>Hobby Learning</h2>
+										<h2>My own projects</h2>
 									</header>
 									<p>
-										
-										Here is a list of sites I've worked on. Any suggestions/feedback welcome.
+										These are projects of my own, in various stages. Each one has its status next to it.
 									</p>
+									<div class="table-wrapper">
+										<table class="alt">
+											<thead>
+												<tr>
+													<th>Project</th>
+													<th>About</th>
+													<th>Status</th>
+													<th>Links</th>
+												</tr>
+											</thead>
+											<tbody>
+												{% for p in site.data.projects %}{% if p.show and p.group == "mine" %}
+												<tr>
+													<td><strong>{{ p.name }}</strong></td>
+													<td>{{ p.description }}</td>
+													<td>{{ p.status }}</td>
+													<td>
+														{% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener noreferrer">Website</a>{% endif %}
+														{% if p.github %}{% if p.url %}<br>{% endif %}<a href="{{ p.github }}" target="_blank" rel="noopener noreferrer">GitHub</a>{% endif %}
+														{% if p.instagram %}<br><a href="{{ p.instagram }}" target="_blank" rel="noopener noreferrer">Instagram</a>{% endif %}
+														{% if p.youtube %}<br><a href="{{ p.youtube }}" target="_blank" rel="noopener noreferrer">YouTube</a>{% endif %}
+														{% if p.substack %}<br><a href="{{ p.substack }}" target="_blank" rel="noopener noreferrer">Substack</a>{% endif %}
+													</td>
+												</tr>
+												{% endif %}{% endfor %}
+											</tbody>
+										</table>
+									</div>
 								</div>
 							</section>
 
 						<!-- Two -->
-							<section id="two" class="spotlights">
-								<section>
-									<a href="https://vappala.com/" class="image" style="overflow: auto;">
-										<img src="images/websites/vappala.jpg" alt="vappala.com" data-position="center center" />
-									</a>
-									<div class="content">
-										<div class="inner">
-											<header class="major">
-												<h3>Vappala</h3>
-											</header>
-											<p>
-												This is a family website to keep the members across the globe be updated about the happening in the taravad(Ancestral house) and Macchu (family temple). The site has a news section which informs about any events done using github blog.
-											</p>
-											<ul class="actions">
-												<li><a href="https://vappala.com/" class="button link" target="_blank" rel="noopener noreferrer">See Live</a></li>																						
-											</ul>
-										</div>
-									</div>
-								</section>
-								<section>
-									<a href="https://writegenie.com/" class="image">
-										<img src="images//websites/writegenie.jpg" alt="" data-position="top center" />
-									</a>
-									<div class="content">
-										<div class="inner">
-											<header class="major">
-												<h3>WriteGenie</h3>
-											</header>
-											<p>
-												This is a website done for a digitalization and publishing company. Pure static site.
-											</p>
-											<ul class="actions">
-												<li><a href="https://writegenie.com/" class="button" target="_blank" rel="noopener noreferrer">See Live</a></li>
-											</ul>
-										</div>
-									</div>
-								</section>
-								<section>
-									<a href="https://blissfulabode.in/" class="image">
-										<img src="images/websites/blissfulabode.jpg" alt="" data-position="25% 25%" />
-									</a>
-									<div class="content">
-										<div class="inner">
-											<header class="major">
-												<h3>Blissful Abode</h3>
-											</header>
-											<p>
-												Website done for an upcoming heritage homestay. Planning to integrate a booking system once the place is operational. 
-											</p>
-											<ul class="actions">
-												<li><a href="https://blissfulabode.in/" class="button" target="_blank" rel="noopener noreferrer">See Live</a></li>
-											</ul>
-										</div>
-									</div>
-								</section>
-								<section>
-									<a href="https://www.stemacademy.in" class="image">
-										<img src="images/websites/stemacademy.jpg" alt="" data-position="top center" />
-									</a>
-									<div class="content">
-										<div class="inner">
-											<header class="major">
-												<h3>Stem Academy</h3>
-											</header>
-											<p>
-												Website done for an educational institute offering STEM based education.(The company has discontinued operation now. So live site not available)
-											</p>
-											<ul class="actions">
-												<li><a href="https://www.stemacademy.in" class="button" target="_blank" rel="noopener noreferrer">See Live</a></li>
-											</ul>
-										</div>
-									</div>
-								</section>
-								<section>
-									<a href="https://dhanyacm.com/" class="image">
-										<img src="images/websites/dhanyacm.jpg" alt="" data-position="25% 25%" />
-									</a>
-									<div class="content">
-										<div class="inner">
-											<header class="major">
-												<h3>Dhanya CM</h3>
-											</header>
-											<p>
-												This website is done to consolidate all my scattered interests in one place. Have also integrated my personal blog from BlogSpot which is running there from 2004.
-											</p>
-											<ul class="actions">
-												<li><a href="https://dhanyacm.com/" class="button" target="_blank" rel="noopener noreferrer">See Live</a></li>
-											</ul>
-										</div>
-									</div>
-								</section>
-												
-							
-								<section>
-									<a href="https://gadgetsbits.com" class="image">
-										<img src="images/websites/gadgetsbits.jpg" alt="" data-position= "top center"/>
-									</a>
-									<div class="content">
-										<div class="inner">
-											<header class="major">
-												<h3>Gadgets Bits</h3>
-											</header>
-											<p>
-												A technical blog in Malayalam. Tried GitHub  blog here too but need to move to WordPress for better control.
-											</p>
-											<ul class="actions">
-												<li><a href="https://gadgetsbits.com" class="button" target="_blank" rel="noopener noreferrer">See Live</a></li>
-											</ul>
-										</div>
-									</div>
-								</section>
-																
-								<section>
-									<a href="https://forgottentastes.com" class="image">
-										<img src="images/websites/forgottentastes.jpg" alt="" data-position="25% 25%" />
-									</a>
-									<div class="content">
-										<div class="inner">
-											<header class="major">
-												<h3>Forgotten Tastes</h3>
-											</header>
-											<p>
-												A WordPress  based food blogging website to refer the traditional tastes of my home kitchen.
-											</p>
-											<ul class="actions">
-												<li><a href="https://forgottentastes.com" class="button" target="_blank" rel="noopener noreferrer">See Live</a></li>
-											</ul>
-										</div>
-									</div>
-								</section>
+							<section id="two">
+								<div class="inner">
+									<header class="major">
+										<h2>Sites I've built for others</h2>
+									</header>
+									<p>
+										Websites done for family, friends and small organisations. Any suggestions or feedback are welcome.
+									</p>
+								</div>
+							</section>
 
+							<section id="three" class="spotlights">
+								{% for p in site.data.projects %}{% if p.show and p.group == "others" %}
 								<section>
-									<a href="https://winningearth.com" class="image">
-										<img src="images/websites/winningearth.jpg" alt="" data-position="top center" />
-									</a>
+									{% if p.url and p.live != false %}<a href="{{ p.url }}" class="image">{% else %}<span class="image">{% endif %}
+										<img src="{{ site.baseurl }}/images/websites/{{ p.image }}" alt="{{ p.name }} website" data-position="{{ p.position | default: 'center center' }}" />
+									{% if p.url and p.live != false %}</a>{% else %}</span>{% endif %}
 									<div class="content">
 										<div class="inner">
 											<header class="major">
-												<h3>Winning Earth</h3>
+												<h3>{{ p.name }}</h3>
 											</header>
-											<p>
-												A sustainable lifestyle brand. A dream project that I am working on currently. Actual site will come up soon.
-											</p>
+											<p>{{ p.description }}</p>
 											<ul class="actions">
-												<li><a href="https://winningearth.com/" class="button" target="_blank" rel="noopener noreferrer">See Live</a></li>
-											</ul>
-										</div>
-									</div>
-								</section> 
-								<!--
-								<section>
-									<a href="https://thesecrettrails.com" class="image">
-										<img src="images/websites/thesecrettrails.jpg" alt="" data-position="25% 25%"  />
-									</a>
-									<div class="content">
-										<div class="inner">
-											<header class="major">
-												<h3>The Secret Trails</h3>
-											</header>
-											<p>
-												A travel website with different travel info
-											</p>
-											<ul class="actions">
-												<li><a href="https://thesecrettrails.com" class="button" target="_blank" rel="noopener noreferrer">See Live</a></li>
+												{% if p.url and p.live != false %}<li><a href="{{ p.url }}" class="button" target="_blank" rel="noopener noreferrer">See Live</a></li>{% else %}<li><span class="button disabled">{{ p.status }}</span></li>{% endif %}
 											</ul>
 										</div>
 									</div>
 								</section>
-								
-								<section>
-									<a href="https://peacockframes.com" class="image">
-										<img src="images/websites/peacockframes.jpg" alt="" data-position="top center" />
-									</a>
-									<div class="content">
-										<div class="inner">
-											<header class="major">
-												<h3>Peacock Frames</h3>
-											</header>
-											<p>
-												A photography website
-											</p>
-											<ul class="actions">
-												<li><a href="https://peacockframes.com" class="button" target="_blank" rel="noopener noreferrer">See Live</a></li>
-											</ul>
-										</div>
-									</div>
-								</section>
-								
-								<section>
-									<a href="https://growmygreens.com" class="image">
-										<img src="images/websites/growmygreens.jpg" alt="" data-position="25% 25%" />
-									</a>
-									<div class="content">
-										<div class="inner">
-											<header class="major">
-												<h3>Grow My Greens</h3>
-											</header>
-											<p>
-												A gardening website
-											</p>
-											<ul class="actions">
-												<li><a href="https://growmygreens.com" class="button" target="_blank" rel="noopener noreferrer">See Live</a></li>
-											</ul>
-										</div>
-									</div>
-								</section> -->
+								{% endif %}{% endfor %}
+							</section>
 
-								
-						</section>
-
-						<!-- Three -->
-							<section id="three">
+						<!-- Four -->
+							<section id="four">
 								<div class="inner">
 									<header class="major">
 										<h2>Contact Me</h2>
 									</header>
 									<p>
-										 If you wish to have me for any web development/consultation, contact me.
+										 If you wish to have me for any web development or consultation, get in touch.
 									</p>
 									<ul class="actions">
 										<li><a href="index.html#contact" class="button next">Contact Me</a></li>

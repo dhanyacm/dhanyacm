@@ -1,6 +1,6 @@
 ---
 layout: default
-description: Dhanya Personal Site Paintings Page
+description: "Sketches and paintings by Dhanya CM, a self-taught hobby."
 title: Paintings
 id: paintings
 frontpage: false
@@ -9,7 +9,7 @@ frontpage: false
 <section id="banner" class="style2">
 						<div class="inner">
 							<span class="image">
-								<img src="images/pic04.jpg" alt="" />
+								<img src="images/pic04.jpg" alt="Banner image for the Sketches and Paintings page" />
 							</span>
 							<header class="major">
 								<h1>Sketches and Paintings</h1>
@@ -28,7 +28,7 @@ frontpage: false
 		<section id="one">
 			<div class="inner">
 				<header class="major">
-					<h2>Ameture Gallery</h2>
+					<h2>Amateur Gallery</h2>
 				</header>
 				<p>
 
@@ -36,6 +36,10 @@ frontpage: false
 			</div>
 		</section>
           
+              {% assign paintings = site.data.creations | where: "category", "painting" | where: "show", true %}
+              {% if paintings.size == 0 %}
+              <section><div class="inner"><p>Paintings will appear here as I add them. In the meantime, see <a href="{{site.baseurl}}/creativestudio.html">Creative Studio</a> and my <a href="{{site.baseurl}}/artandcrafts.html">Art and Crafts</a>.</p></div></section>
+              {% else %}
               <section class="gallery-block compact-gallery">
 			<div class="container">
 			   <div class="box alt">
@@ -43,13 +47,13 @@ frontpage: false
 				   <div class="gallery-carousel">
 
   <div class="carousel-slides">
-    {% for painting in site.data.paintings %}
+    {% for painting in paintings %}
       {% assign index = forloop.index %}
       {% assign prev = forloop.index0 | minus: 1 %}
       {% assign next = forloop.index0 | plus: 1 %}
 
       {% if forloop.first %}
-        {% assign prev = site.data.paintings.size | minus: 1 %}
+        {% assign prev = paintings.size | minus: 1 %}
       {% endif %}
 
       {% if forloop.last %}
@@ -59,8 +63,8 @@ frontpage: false
       <div class="carousel-slide" id="slide-{{ index }}">
 
         <img
-          src="{{ site.baseurl }}/images/paintings/{{ painting.file }}"
-          alt="{{ painting.title }}"
+          src="{{ site.baseurl }}{{ painting.image }}"
+          alt="{{ painting.alt | default: painting.title }}"
         />
 
         <div class="caption">
@@ -80,11 +84,11 @@ frontpage: false
 
   <!-- Thumbnails -->
   <div class="carousel-thumbs">
-    {% for painting in site.data.paintings %}
+    {% for painting in paintings %}
       <a href="#slide-{{ forloop.index }}" class="thumb">
         <img
-          src="{{ site.baseurl }}/images/paintings/{{ painting.file }}"
-          alt="{{ painting.title }}"
+          src="{{ site.baseurl }}{{ painting.image }}"
+          alt="{{ painting.alt | default: painting.title }}"
         />
       </a>
     {% endfor %}
@@ -117,6 +121,7 @@ frontpage: false
 			  </div>				
 		     </div>
 	     </section>
+              {% endif %}
           
        
           </div>

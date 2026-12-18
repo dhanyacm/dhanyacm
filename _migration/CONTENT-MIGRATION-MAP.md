@@ -90,3 +90,24 @@ Result: 7 categories would need 7 tiles. The brief says to keep the current coun
 - D7: What to do with the unfinished Tech Talks page.
 - D8: Current text for the Now page.
 - D9: Whether to remove the files listed in section 4 from the repo.
+
+## 7. Decisions received and what was done (18 Dec 2026)
+
+| # | Your answer | Action |
+|---|---|---|
+| D1 | Six tiles; About Me stays on the intro button | Tiles are now Professional Journey, Creative Studio, Explorations, Thoughts & Memories, Things I'm Building and Now. Same component, same images, same colours |
+| D2 | Wants a static-site alternative | Form now posts to formsubmit.co (no sign-up). Needs one activation click |
+| D4 | Oormakoodu is an Instagram/YouTube page, The Unheld is a Substack, Grow My Greens is planned | All three listed in `_data/projects.yml` with your wording, no links, because no URLs were given |
+| D5 | Life Goals is a private reminder, not a public page | Not linked anywhere. Set to `noindex` and removed from the sitemap. **Still reachable at /lifegoals.html**, because the file is in the repo. The Karnataka markup was not touched |
+| D6 | The three paintings were placeholders; wants an easy way to post creations | `_data/paintings.yml` moved to `_migration/retired/`. Added `_data/creations.yml`, shown on Creative Studio and (category `painting`) on the Paintings page. Seeded with your two upcycle projects. The "RaviVarma" test post and the four 2018 scans were left untouched |
+| D7 | Point Tech Talks at tech.dhanyacm.com for now | `/techtalks.html` now redirects there. The original template is kept in `_migration/retired/` |
+| D9 | Remove the five files | Removed from `assets/`. They remain in git history |
+| D3, D8 | Not answered | D3: AI is only mentioned as an interest on the About page; the CV lists analytics only as far as the page already supports. D8: Now page seeded with this site, Peacock Frames and The Secret Trails; other sections hidden |
+
+## 8. Other changes made
+
+- `resume.html`: banner title now "Professional Journey" (matches the page title), "Areas of Expertise" section added using only facts already on the page, Travel card icon changed from a briefcase to a plane, long Certifications heading allowed to wrap on mobile, dead commented download link removed.
+- `aboutme.html`: outdated Ericsson sentence replaced, typos fixed. The personal passages and the song lines were not touched.
+- `_includes/header.html`: per-page description, canonical and Open Graph tags, noindex support, menu now lists every section, logo link fixed.
+- Winning Earth no longer shows a broken image (it moved into the projects table).
+- `css/`, `js/` and `images/` are unchanged.

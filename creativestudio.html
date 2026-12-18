@@ -1,0 +1,86 @@
+---
+layout: default
+description: "Dhanya CM's creative studio: photography on Peacock Frames, paintings, upcycled crafts, embroidery and other things I make."
+title: Creative Studio
+id: creativestudio
+frontpage: false
+---
+
+	<section id="banner" class="style2">
+		<div class="inner">
+			<span class="image">
+				<img src="images/pic02.jpg" alt="Banner image for the Creative Studio page" />
+			</span>
+			<header class="major">
+				<h1>Creative Studio</h1>
+			</header>
+			<div class="content">
+				<p>Photographs, paintings, crafts and embroidery. The things I make when I am not at work.</p>
+			</div>
+		</div>
+	</section>
+
+<!-- Main -->
+<div id="main" class="alt">
+
+	<section id="one">
+		<div class="inner">
+			<header class="major">
+				<h2>Photography</h2>
+			</header>
+			<p>
+				Photography began on my journeys, when I felt compelled to capture the beauty around me. My photographs now live on Peacock Frames, a photography journal I am rebuilding, and on Flickr.
+			</p>
+			<ul class="actions">
+				<li><a href="https://github.com/dhanyacm/peacockframes" class="button primary" target="_blank" rel="noopener noreferrer">Peacock Frames</a></li>
+				<li><a href="https://www.flickr.com/photos/dhanyacm/" class="button" target="_blank" rel="noopener noreferrer">Flickr</a></li>
+			</ul>
+		</div>
+	</section>
+
+	<section id="two">
+		<div class="inner">
+			<header class="major">
+				<h2>Paintings and crafts</h2>
+			</header>
+			<p>
+				Crafting has always been a part of my life, from embroidery, sewing and knitting to sketching, painting and upcycling. I rarely stick to mastering just one, and I enjoy that. More of my work, with short notes on how I made it, is on my blog.
+			</p>
+			<ul class="actions stacked">
+				<li><a href="{{site.baseurl}}/paintings.html" class="button">Sketches and Paintings</a></li>
+				<li><a href="{{site.baseurl}}/artandcrafts.html" class="button">Art and Crafts</a></li>
+				<li><a href="https://blog.dhanyacm.com/search/label/Arts%20and%20Crafts" class="button" target="_blank" rel="noopener noreferrer">Arts and Crafts on my blog</a></li>
+			</ul>
+		</div>
+	</section>
+
+	{% assign shown = site.data.creations | where: "show", true %}
+	{% if shown.size > 0 %}
+	<section id="three">
+		<div class="inner">
+			<header class="major">
+				<h2>Recent creations</h2>
+			</header>
+		</div>
+	</section>
+	<section id="four" class="spotlights">
+		{% for c in shown %}
+		<section>
+			<a href="{% if c.link %}{{ site.baseurl }}{{ c.link }}{% else %}{{ site.baseurl }}{{ c.image }}{% endif %}" class="image">
+				<img src="{{ site.baseurl }}{{ c.image }}" alt="{{ c.alt }}" data-position="center center" />
+			</a>
+			<div class="content">
+				<div class="inner">
+					<header class="major">
+						<h3>{{ c.title }}</h3>
+					</header>
+					<p>{{ c.description }}</p>
+					{% if c.link %}<ul class="actions"><li><a href="{{ site.baseurl }}{{ c.link }}" class="button">How I made it</a></li></ul>{% endif %}
+				</div>
+			</div>
+		</section>
+		{% endfor %}
+	</section>
+	{% endif %}
+
+</div>

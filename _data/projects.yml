@@ -1,0 +1,113 @@
+# Things I'm Building: one entry per project.
+# To add a project, copy an entry and fill it in. To hide one without deleting it, set show: false.
+#
+# group:       "mine" (my own projects) or "others" (sites built for family, friends or clients)
+# status:      free text, e.g. Live, In progress, Planned, Archived
+# url / github / instagram / youtube / substack: leave out anything that doesn't exist yet
+# image:       optional screenshot under images/websites/. With an image the project appears as a
+#              spotlight; without one it appears in the "In progress and planned" table.
+# live:        set to false when a site has been shut down, so no "See Live" button is shown.
+
+- name: Peacock Frames
+  group: mine
+  show: true
+  status: Being rebuilt
+  description: A photography journal of my pictures, organised into collections.
+  github: https://github.com/dhanyacm/peacockframes
+
+- name: The Secret Trails
+  group: mine
+  show: true
+  status: Being rebuilt
+  description: A personal travel archive of the places I have been and the experiences I want to have.
+  url: https://thesecrettrails.com/
+  github: https://github.com/dhanyacm/TheSecretTrails
+
+- name: Winning Earth
+  group: mine
+  show: true
+  status: In progress
+  description: A sustainable lifestyle brand. A dream project that I am working on currently. The actual site will come up soon.
+  url: https://winningearth.com/
+
+- name: Grow My Greens
+  group: mine
+  show: true
+  status: Planned
+  description: A gardening project in the making, with a website and linked Instagram and YouTube pages for the things I grow.
+
+- name: Oormakoodu
+  group: mine
+  show: true
+  status: Ongoing
+  description: My memories, shared on Instagram and YouTube.
+
+- name: The Unheld
+  group: mine
+  show: true
+  status: Ongoing
+  description: Writing on Substack.
+
+- name: Vappala
+  group: others
+  show: true
+  status: Live
+  image: vappala.jpg
+  position: center center
+  description: A family website to keep members across the globe updated about happenings in the taravad (ancestral house) and Macchu (family temple). The site has a news section that announces events, built as a GitHub blog.
+  url: https://vappala.com/
+
+- name: WriteGenie
+  group: others
+  show: true
+  status: Live
+  image: writegenie.jpg
+  position: top center
+  description: A website done for a digitalization and publishing company. A pure static site.
+  url: https://writegenie.com/
+
+- name: Blissful Abode
+  group: others
+  show: true
+  status: Live
+  image: blissfulabode.jpg
+  position: 25% 25%
+  description: A website done for an upcoming heritage homestay. A booking system is planned once the place is operational.
+  url: https://blissfulabode.in/
+
+- name: Stem Academy
+  group: others
+  show: true
+  status: Archived
+  image: stemacademy.jpg
+  position: top center
+  description: A website done for an educational institute offering STEM based education. The company has discontinued operation, so the live site is no longer available.
+  url: https://www.stemacademy.in
+  live: false
+
+- name: Dhanya CM
+  group: others
+  show: true
+  status: Live
+  image: dhanyacm.jpg
+  position: 25% 25%
+  description: This website, done to consolidate all my scattered interests in one place. It also brings in my personal blog, which has been running on Blogspot since 2004.
+  url: https://dhanyacm.com/
+
+- name: Gadgets Bits
+  group: others
+  show: true
+  status: Live
+  image: gadgetsbits.jpg
+  position: top center
+  description: A technical blog in Malayalam. I tried a GitHub blog here too but need to move to WordPress for better control.
+  url: https://gadgetsbits.com
+
+- name: Forgotten Tastes
+  group: others
+  show: true
+  status: Live
+  image: forgottentastes.jpg
+  position: 25% 25%
+  description: A WordPress based food blogging website to refer to the traditional tastes of my home kitchen.
+  url: https://forgottentastes.com

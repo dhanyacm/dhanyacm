@@ -1,0 +1,26 @@
+# Creations: paintings, crafts, embroidery and other things I make.
+# To add one, copy an entry, drop the picture into images/creations/ and fill in the fields.
+#
+# category:    painting | craft | embroidery | other
+# image:       path starting with /images/
+# alt:         one sentence describing the picture, for people using screen readers
+# link:        optional page or blog post with the full story / tutorial
+# show:        set to false to hide an entry without deleting it
+
+- title: Upcycled Pickle Jar
+  category: craft
+  show: true
+  date: 2019-06-14
+  image: /images/art/picklejar.jpg
+  alt: A plain glass jar with a green lid, and below it the same jar turned into a glowing lantern with a couple's silhouette and small stars.
+  description: A used jar turned into a lantern with a silhouette, tissue frosting and a few glittery stars.
+  link: /crafts/2019/06/14/desktop_light_upcycled.html
+
+- title: Upcycled Beer Bottle
+  category: craft
+  show: true
+  date: 2019-10-14
+  image: /images/art/beerbottle.jpg
+  alt: A bottle with a pale chalk-paint finish and a pink flower blended in from decoupage tissue.
+  description: A beer bottle given a chalk-paint base, a decoupage flower and a coat of varnish.
+  link: /crafts/2019/10/14/beer_bottle_upcycled.html

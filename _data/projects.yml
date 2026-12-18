@@ -13,7 +13,7 @@
   show: true
   status: Being rebuilt
   description: A photography journal of my pictures, organised into collections.
-  github: https://github.com/dhanyacm/peacockframes
+  url: https://peacockframes.com/
 
 - name: The Secret Trails
   group: mine
@@ -21,8 +21,7 @@
   status: Being rebuilt
   description: A personal travel archive of the places I have been and the experiences I want to have.
   url: https://thesecrettrails.com/
-  github: https://github.com/dhanyacm/TheSecretTrails
-
+  
 - name: Winning Earth
   group: mine
   show: true
@@ -35,6 +34,7 @@
   show: true
   status: Planned
   description: A gardening project in the making, with a website and linked Instagram and YouTube pages for the things I grow.
+  url: https://growmygreens.com/
 
 - name: Oormakoodu
   group: mine
